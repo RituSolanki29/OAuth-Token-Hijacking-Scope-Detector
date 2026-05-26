@@ -230,10 +230,10 @@ Applied to scopes not covered by a matched combo:
 
 | Score | Level | Action |
 |---|---|---|
-| 0 – 39 | 🟢 LOW | No action required |
-| 40 – 69 | 🔵 MEDIUM | Review recommended |
-| 70 – 89 | 🟡 HIGH | Revoke recommended |
-| 90 – 100 | 🔴 CRITICAL | Immediate eviction required |
+| 0 – 39 | LOW | No action required |
+| 40 – 69 | MEDIUM | Review recommended |
+| 70 – 89 | HIGH | Revoke recommended |
+| 90 – 100 | CRITICAL | Immediate eviction required |
 
 ### Formula
 
@@ -258,19 +258,6 @@ Event types:
 | `token_captured` | Offensive | Token exchange succeeded |
 | `exfil_complete` | Offensive | Gmail + Drive data pulled |
 | `token_evicted` | Both | Kill switch fired |
-
----
-
-## Standalone Exfiltration Test
-
-Test exfiltration without running the full OAuth flow:
-
-```bash
-cd offensive
-python exfiltrator.py <your_access_token_here>
-```
-
-Outputs victim Gmail profile, last 5 inbox email subjects and senders, and last 5 modified Drive files.
 
 ---
 
