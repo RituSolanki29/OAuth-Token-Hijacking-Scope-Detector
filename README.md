@@ -1,6 +1,6 @@
 # OAuth Token Hijacking & Scope Abuse Detector
 
-> A cybersecurity research project that simulates a full OAuth 2.0 token hijacking attack and detects it in real time using an algorithmic risk scoring engine and a SOC analyst dashboard.
+> OAuth Token Hijacking & Scope Abuse Detector is a cybersecurity research project that simulates real-world OAuth 2.0 token hijacking attacks and detects malicious scope abuse in real time. It features both an offensive attack simulation and a defensive SOC dashboard with algorithmic risk scoring, live threat monitoring, and token eviction capabilities. Built using Python, Flask, Google APIs, and OAuth 2.0 workflows for security education and research.
 
 ---
 
